@@ -3,8 +3,10 @@
 ### **Setup**
 
 * [[Home]]
-* [[BLE open API]]
 
+### BLE Open API
+
+* [[BLE Open API]]
 
 ### **Features**
 
