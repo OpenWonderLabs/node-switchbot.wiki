@@ -1,6 +1,0 @@
-### [[Bot BLE Open API]]
-### [[Color Bulb BLE Open API]]
-### [[Contact Sensor BLE Open API]]
-### [[Curtain BLE Open API]]
-### [[Meter BLE Open API]]
-### [[Motion Sensor BLE Open API]]
